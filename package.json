@@ -24,14 +24,14 @@
     "check": "bun run lint && bun run typecheck && bun run test"
   },
   "dependencies": {
-    "@tauri-apps/api": "^2.12.5",
-    "vue": "^3.5.45"
+    "@tauri-apps/api": "^2.13.0",
+    "vue": "^3.5.47"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
-    "@rsbuild/core": "^2.3.3",
-    "@tauri-apps/cli": "^2.12.6",
-    "@types/bun": "^1.4.4",
+    "@biomejs/biome": "^2.6.9",
+    "@rsbuild/core": "^2.3.7",
+    "@tauri-apps/cli": "^2.13.0",
+    "@types/bun": "^1.4.5",
     "typescript": "^7.0.2"
   }
 }
